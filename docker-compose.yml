@@ -1,0 +1,14 @@
+version: '3'
+
+services:
+  db:
+    build: db
+  web:
+    build: web
+    command: sh -c "sleep 2 && ./bin/django runserver 0.0.0.0:8000 --settings=project.settings_docker"
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+    volumes:
+      - ./web/apps:/site/apps

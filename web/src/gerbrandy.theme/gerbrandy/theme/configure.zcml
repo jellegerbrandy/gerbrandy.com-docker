@@ -1,0 +1,24 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:five="http://namespaces.zope.org/five"
+    xmlns:cmf="http://namespaces.zope.org/cmf"
+    xmlns:i18n="http://namespaces.zope.org/i18n"
+    xmlns:browser="http://namespaces.zope.org/browser"
+    i18n_domain="gerbrandy.theme">
+
+  <five:registerPackage package="." initialize=".initialize" />
+  <include package=".browser" />
+  <include file="skins.zcml" />
+  <include file="profiles.zcml" />
+
+  <include package="archetypes.schemaextender" />
+  <adapter factory=".extender.PageExtender" />
+  <browser:page
+      for="Products.ATContentTypes.interface.IATDocument"
+      layer="gerbrandy.theme.interfaces.IProductSpecific"
+      class=".extender.ImageMini"
+      name="image_mini"
+      permission="zope2.View"
+      />
+
+</configure>

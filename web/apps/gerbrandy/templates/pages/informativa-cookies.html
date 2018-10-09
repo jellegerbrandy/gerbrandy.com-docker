@@ -1,0 +1,56 @@
+
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Informativa Cookies</h2>
+<p>In questa pagina si descrivono le modalità di gestione del sito in riferimento al trattamento dei dati personali degli utenti che 
+lo consultano secondo le disposizioni contenute nel <strong>Provvedimento del Garante per la protezione dei dati personali n. 229/2014</strong>. Tale provvedimento riguarda l’informativa sull’uso di cookie di profilazione e di terze parti e che serve a rendere consapevole dell’utilizzo che si sta facendo dei dati personali di coloro che interagiscono con i servizi web 
+di {{ dentistdata.name }}, accessibili per via telematica a partire dall’indirizzo: 
+<a title="{{ dentistdata.name }}" href="http://{{ site.domain }}">http://{{ site.domain }}</a> –  corrispondente alla pagina iniziale del sito di <strong>{{ dentistdata.name }}</strong>.<br>
+L’informativa è resa solo per il sito di {{ site.domain }} e non anche per altri siti web eventualmente consultati dall’utente tramite link.</p>
+<p>Si tratta di un’informativa che è resa anche ai sensi dell<strong>‘art.13 del d.lg. n. 196/2003 – Codice in materia di protezione dei dati personali</strong> a coloro che interagiscono con i servizi web di <strong>
+{{ dentistdata.name }}</strong>, per maggiori informazioni consultare la nostra <a title="Informativa Privacy" href="/informativa-privacy/">informativa sulla privacy</a>.</p>
+<p>Questo sito web utilizza cookie e per garantire il corretto funzionamento delle procedure e migliorare l’esperienza di uso nel corso della navigazione. Il presente documento fornisce informazioni dettagliate sull’uso dei cookie e come essi sono utilizzati da 
+{{ dentistdata.name}} e su come gestirli.</p>
+<p><strong>Definizioni</strong><br>
+I cookie sono brevi sequenze alfanumeriche che permettono al server web di memorizzare sulbrowser dell’utente informazioni da riutilizzare nel corso della medesima visita al sito (cookie di sessione) o in seguito, anche a distanza di giorni (cookie persistenti). I cookie vengono memorizzati, in base alle preferenze dell’utente, dal singolo browser sullo specifico dispositivo utilizzato (computer, tablet, smartphone).</p>
+<p>Esistono vari tipi di cookie:</p>
+<ul>
+<li><strong>Cookie tecnici</strong>: i cookie di questo tipo sono necessari per il corretto funzionamento di alcune aree del sito. In assenza di tali cookie, il sito o alcune porzioni di esso potrebbero non funzionare correttamente. Pertanto, essi sono gli unici cookie ammessi senza il consenso dei visitatori dall’ Provvedimento del Garante per la protezione dei dati personali n. 229/2014 . I cookie di questa categoria vengono sempre inviati dal nostro dominio.</li>
+<li><strong>Cookie analitici</strong>: i cookie di questo tipo vengono utilizzati per raccogliere informazioni sull’utilizzo del sito Web da parte dei visitatori, le parole chiave usate per raggiungere il sito, i siti Web visitati e le origini del traffico da cui provengono i visitatori per le campagne di marketing. Il titolare può utilizzare tali informazioni per compilare rapporti e migliorare il Sito. I cookie raccolgono informazioni in forma anonima. I cookie di questo tipo vengono inviati dal nostro dominio o da domini di terze parti.</li>
+<li><strong>Cookie per l’integrazione di funzionalità di terze parti</strong>: i cookie di questo tipo vengono utilizzati per integrare funzionalità di terze parti nel Sito (ad esempio, moduli per i commenti o icone di social network che consentono ai visitatori di condividere il contenuto del sito). I cookie di questa categoria possono essere inviati dai domini dei siti partner o che comunque offrono le funzionalità presenti nel sito.</li>
+<li><strong>Cookie di profilazion</strong>e: sono volti a creare profili relativi all’utente e vengono utilizzati al fine di inviare messaggi pubblicitari in linea con le preferenze manifestate dallo stesso nell’ambito della navigazione in rete.</li>
+</ul>
+<p><strong>Cookie di terze parti</strong><br>
+Accedendo ad un sito web come il nostro si posso ricevere sia cookie proprietari, interni al sito visitato, sia da siti gestiti da altre organizzazioni, ad esempio tramite plugin e widget di Facebook, Twitter e altre social sites, presenti solitamente per finalità legate alla condivisione dei contenuti sui social network.</p>
+<p>Per le informative e per disattivare i cookie di profilazione erogati da terze parti vai sul sito: <a href="http://www.youronlinechoices.com/it">http://www.youronlinechoices.com/it</a></p>
+<p>La presenza di questi plugin comporta la trasmissione di cookie da e verso tutti i siti gestiti daorganizzazioni terze. La gestione delle informazioni raccolte da “terze parti” è disciplinata dalle relative informative cui si prega di fare riferimento. Per garantire una maggiore trasparenza e comodità, si riportano qui di seguito gli indirizzi web delle diverse informative e delle modalità per la gestione dei cookie.</p>
+<p>Facebook informativa: <a href="https://www.facebook.com/help/cookies/" target="_blank">https://www.facebook.com/help/cookies/</a><br>
+Facebook (configurazione): accedere al proprio account. Sezione privacy.<br>
+Twitter informative: <a href="https://support.twitter.com/articles/20170514" target="_blank">https://support.twitter.com/articles/20170514</a><br>
+Twitter (configurazione): <a href="https://twitter.com/settings/security" target="_blank">https://twitter.com/settings/security</a><br>
+Linkedin informativa: <a href="https://www.linkedin.com/legal/cookie-policy" target="_blank">https://www.linkedin.com/legal/cookie-policy</a><br>
+Linkedin (configurazione): <a href="https://www.linkedin.com/settings/" target="_blank">https://www.linkedin.com/settings/</a><br>
+Google+ informativa: <a href="http://www.google.it/intl/it/policies/technologies/cookies/" target="_blank">http://www.google.it/intl/it/policies/technologies/cookies/</a><br>
+Google+ (configurazione): <a href="http://www.google.it/intl/it/policies/technologies/managing/" target="_blank">http://www.google.it/intl/it/policies/technologies/managing/</a></p>
+<p><strong>Google Analytics</strong><br>
+Questo sito include anche talune componenti trasmesse da Google Analytics, un servizio di analisi del traffico web fornito da Google, Inc. (“Google”). Anche in questo caso si tratta di cookie di terze parti raccolti e gestiti in modo anonimo per monitorare e migliorare le prestazioni del sito ospite (performance cookie).</p>
+<p>Google Analytics utilizza i “cookie” per raccogliere e analizzare in forma anonima le informazioni sui comportamenti di utilizzo del sito (compreso l’indirizzo IP dell’utente). Tali informazioni vengono raccolte da Google Analytics, che le elabora allo scopo di redigere report per gli operatori del sito ospitante riguardanti le attività sui siti web stessi. Google non associa l’indirizzo IP a nessun altro dato posseduto da Google né cerca di collegare un indirizzo IP con l’identità di un utente. Google può anche comunicare queste informazioni a terzi ove ciò sia imposto dalla legge o laddove tali terzi trattino le suddette informazioni per conto di Google.</p>
+<p>Per ulteriori informazioni, si rinvia al link di seguito indicato: <a href="https://www.google.it/policies/privacy/partners/" target="_blank">https://www.google.it/policies/privacy/partners/</a></p>
+<p>L’utente può disabilitare in modo selettivo l’azione di Google Analytics installando sul proprio browser la componente di opt-out fornito da Google. Per disabilitare l’azione di Google Analytics, si rinvia al link di seguito indicato: <a href="https://tools.google.com/dlpage/gaoptout" target="_blank">https://tools.google.com/dlpage/gaoptout</a></p>
+<p><strong>Durata dei cookie</strong><br>
+Alcuni cookie (cookie di sessione) restano attivi solo fino alla chiusura del browser o all’esecuzione del comando di logout. Altri cookie “sopravvivono” alla chiusura del browser e sono disponibili anche in successive visite dell’utente.</p>
+<p>Questi cookie sono detti persistenti e la loro durata è fissata dal server al momento della loro creazione. Una durata è sempre specificata, anche se può essere in un futuro molto distante, rendendo i cookie “infiniti” nella pratica.</p>
+<p><strong>Gestione dei cookie</strong><br>
+L’utente può decidere se accettare o meno i cookie utilizzando le impostazioni del proprio browser.</p>
+<p>Attenzione: la disabilitazione totale o parziale dei cookie tecnici o di terze parti può compromettere l’utilizzo di alcune funzionalità del sito.</p>
+<p>I migliori browser consentono di definire impostazioni diverse per i cookie “proprietari” e per quelli di “terze parti”.</p>
+<p>Di seguito le risorse web che illustrano come procedere per ciascun dei principali browser:</p>
+<ul>
+<li>Chrome: <a href="https://support.google.com/chrome/answer/95647?hl=it" target="_blank">https://support.google.com/chrome/answer/95647?hl=it</a></li>
+<li>Firefox: <a href="https://support.mozilla.org/it/kb/Gestione%20dei%20cookie" target="_blank">https://support.mozilla.org/it/kb/Gestione%20dei%20cookie</a></li>
+<li>Internet Explorer: <a href="http://windows.microsoft.com/it-it/windows7/how-to-manage-cookies-in-internet-explorer-9" target="_blank">http://windows.microsoft.com/it-it/windows7/how-to-manage-cookies-in-internet-explorer-9</a></li>
+<li>Opera: <a href="http://help.opera.com/Windows/10.00/it/cookies.html" target="_blank">http://help.opera.com/Windows/10.00/it/cookies.html</a></li>
+<li>Safari: <a href="http://support.apple.com/kb/HT1677?viewlocale=it_IT" target="_blank">http://support.apple.com/kb/HT1677?viewlocale=it_IT</a></li>
+</ul>
+  {% endblock %}

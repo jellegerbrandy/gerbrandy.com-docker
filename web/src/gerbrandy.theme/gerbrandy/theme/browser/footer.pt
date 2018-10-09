@@ -1,0 +1,46 @@
+<metal:block use-macro="here/global_defines/macros/defines" />
+
+<div id="above-footer-container">
+    <div id="above-footer">
+    </div>
+</div>
+
+<!--
+<div id="portal-footer-container">
+    <div id="portal-footer">
+
+        <table>
+            <tr>
+                <td class="leftColumn">
+                    <div class="footerText"
+                          tal:define="lang_folder python:portal[context.REQUEST['LANGUAGE']]"     
+                          tal:content="structure lang_folder/admin/footer-text/getText|nothing" />
+                </td>
+                <td class="rightColumn">
+                    <div id="footer-logos">
+                        <a href="http://python.org/"><img tal:attributes="src string:${portal_url}/python.jpeg" /></a>
+                        <a href="http://www.zope.org/"><img tal:attributes="src string:${portal_url}/zope.jpeg" /></a>
+                        <a href="http://plone.org/"><img tal:attributes="src string:${portal_url}/plone.jpeg" /></a>
+                        <a href="http://grok.zope.org/"><img tal:attributes="src string:${portal_url}/grok.jpeg" /></a>
+                        <a href="http://www.mysql.com/"><img tal:attributes="src string:${portal_url}/mysql.jpeg" /></a>
+                    </div>
+                </td>
+            <tr>
+        </table>
+    </div>
+</div>
+-->
+
+<div id="portal-footer">
+    <div class="footerText"
+          tal:define="lang_folder python:portal[context.REQUEST['LANGUAGE']]"     
+          tal:content="structure lang_folder/admin/footer-text/getText|nothing" />
+
+</div>
+
+<div id="feet-container">
+    <div id="feet">
+        <img tal:attributes="src string:${portal_url}/feet.png" />
+    </div>
+</div>
+

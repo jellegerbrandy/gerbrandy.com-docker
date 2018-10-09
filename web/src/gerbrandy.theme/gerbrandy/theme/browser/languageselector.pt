@@ -1,0 +1,37 @@
+<tal:define define="isanon python:context.restrictedTraverse('@@plone_portal_state').anonymous()">
+
+<tal:language tal:condition="python:view.available()">
+    <ul id="portal-languageselector"
+        tal:define="showFlags view/showFlags;
+                    languages view/get_languages;">
+        <tal:language repeat="lang languages">
+        <li tal:define="code lang/code;
+                        selected lang/selected"
+            tal:attributes="class python: selected and 'currentLanguage' or '';">
+                <a href=""
+                   tal:define="flag lang/flag|nothing;
+                               name lang/native|lang/name"
+                   tal:attributes="href lang/url;
+                                   title name">
+                    <tal:flag condition="python:showFlags and flag">
+                        <img
+                             width="14"
+                             height="11"
+                             alt=""
+                             tal:attributes="src string:${view/portal_url}/${code}.jpg;
+                                             alt python: name;
+                                             title python: name;
+                                             class python: selected and 'currentItem' or '';" />
+                    </tal:flag
+                    ><tal:nonflag condition="python:not showFlags or not flag"
+                                 replace="code">language name</tal:nonflag
+                    ></a>&nbsp;
+                    <span tal:condition="not:repeat/lang/end">/</span>
+        </li>
+        </tal:language>
+    </ul>
+
+</tal:language>
+<ul tal:condition="isanon" id="portal-languageselector" style="height:21px;">
+</ul>
+</tal:define>

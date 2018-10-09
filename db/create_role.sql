@@ -1,0 +1,1 @@
+CREATE ROLE gerbrandy WITH SUPERUSER

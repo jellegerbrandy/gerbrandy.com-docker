@@ -1,0 +1,22 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:genericsetup="http://namespaces.zope.org/genericsetup"
+    i18n_domain="gerbrandy.theme">
+
+  <genericsetup:registerProfile
+      name="default"
+      title="gerbrandy.theme"
+      directory="profiles/default"
+      description='Extension profile for the "gerbrandy.theme" Plone theme.'
+      provides="Products.GenericSetup.interfaces.EXTENSION"
+      />
+
+  <genericsetup:importStep
+      name="gerbrandy.theme.various"
+      title="gerbrandy.theme: miscellaneous import steps"
+      description="Various import steps that are not handled by GS import/export handlers."
+      handler="gerbrandy.theme.setuphandlers.setupVarious">
+    <depends name="skins"/>
+  </genericsetup:importStep>
+
+</configure>

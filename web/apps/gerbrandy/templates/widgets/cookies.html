@@ -1,0 +1,56 @@
+   <!-- Begin Cookie Consent plugin by Silktide - http://silktide.com/cookieconsent -->
+    <link rel="stylesheet" type="text/css" href="http://assets.cookieconsent.silktide.com/current/style.min.css"/>
+    <script type="text/javascript" src="http://assets.cookieconsent.silktide.com/current/plugin.min.js"></script>
+    <script type="text/javascript">
+        // <![CDATA[
+        cc.initialise({
+            cookies: {
+                analytics: {},
+                necessary: {}
+            },
+            settings: {
+                ignoreDoNotTrack: true,
+                disableallsites: true,
+                bannerPosition: "bottom",
+                consenttype: "implicit",
+                hideprivacysettingstab: true,
+                refreshOnConsent: false
+            },
+     {% ifequal LANGUAGE_CODE  'it' %}
+            strings: {
+                analyticsDefaultDescription: 'Misuriamo in maniera anonima l\'utilizzo di questo sito per migliorarlo.',
+                advertisingDefaultTitle: 'Annunci',
+                advertisingDefaultDescription: 'Gli annunci mostrati saranno scelti in base alle vostre preferenze.',
+                necessaryDefaultTitle: 'Strettamente necessari.',
+                necessaryDefaultDescription: 'Alcuni cookies di questo sito sono strettamente necessari al suo funzionamento.',
+                closeWindow: 'Chiudi',
+                learnMore: 'Approfondisci',
+                notificationTitle: 'La tua esperienza su questo sito viene migliorata dall\'uso dei cookies.',
+                notificationTitleImplicit: 'Usiamo i cookies per assicurarti un\'esperienza migliore su questo sito.',
+                seeDetails: 'vedi dettagli',
+                seeDetailsImplicit: 'cambia impostazioni',
+                hideDetails: 'nascondi dettagli',
+                allowCookies: 'Permetti cookies',
+                allowCookiesImplicit: 'Chiudi',
+                allowForAllSites: 'Permetti per tutti i siti',
+                savePreference: 'Salva impostazioni',
+                saveForAllSites: 'Salva per tutti i siti',
+                privacySettingsDialogTitleB: 'per questo sito',
+                privacySettingsDialogSubtitle: 'Alcune funzionalità di questo sito richiedono che venga ricordato chi siete',
+                changeForAllSitesLink: 'Cambia le impostazioni per tutti i siti',
+                preferenceUseGlobal: 'Usa le impostazioni globali',
+                preferenceDecline: 'Non acconsento',
+                notUsingCookies: 'Questo sito non utilizza i cookies',
+                allSitesSettingsDialogTitleB: 'Per tutti i siti',
+                allSitesSettingsDialogSubtitle: 'Puoi acconsentire per tutti i siti che usano questo plugin',
+                backToSiteSettings: 'Torna alle impostazioni del sito',
+                preferenceAsk: 'Chiedi tutte le volte',
+                preferenceAlways: 'Acconsenti sempre',
+                preferenceNever: 'Non acconsentire mai'
+            }
+    {% endifequal %}
+        });
+        // ]]>
+        </script>
+<!-- End Cookie Consent plugin -->
+ 

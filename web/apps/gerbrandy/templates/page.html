@@ -1,0 +1,33 @@
+{% extends "index.html" %}
+{% load thumbnail i18n %}
+{% block content %}
+    <!-- Services Section -->
+    <section id="page-content" class="bg-light-gray">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-heading">{{ page.title }}</h2>
+                    <h3 class="section-subheading text-muted">{{ page.subtitle }}</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 text-center">
+                    {% thumbnail page.image '720' as im %}
+                         <img src="{{ im.url }}" width="{{ im.width }}" height="{{ im.height }}" class="img-responsive" alt="">
+                        {% empty %}
+                                 <span style="height:360px;width:260px;" class="img-responsive">&nbsp;</span>
+                        {% endthumbnail %}
+                </div>
+                <div class="col-lg-6">
+                <div>
+                    {{ page.content|safe }}
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+{% endblock %} 
+    
+    

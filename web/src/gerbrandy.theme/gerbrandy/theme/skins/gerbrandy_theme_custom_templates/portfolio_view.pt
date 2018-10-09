@@ -1,0 +1,53 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en"
+      xmlns:tal="http://xml.zope.org/namespaces/tal"
+      xmlns:metal="http://xml.zope.org/namespaces/metal"
+      xmlns:i18n="http://xml.zope.org/namespaces/i18n"
+      lang="en"
+      metal:use-macro="here/main_template/macros/master"
+      i18n:domain="plone">
+
+<body>
+
+<div metal:fill-slot="main"
+     tal:define="current_lang python: context.restrictedTraverse('@@plone_portal_state').language();
+                 lang_table python:{'it':'dettagli', 'en':'more', 'nl':'meer informatie'};
+                 more_info_str python:lang_table[current_lang];">
+
+    <h1>Portfolio</h1>
+
+    <p class="documentDescription" tal:content="structure context/portfolio-view/Description" />
+    <div tal:content="structure context/portfolio-view/getText" />
+
+    <div id="portfolio-items">
+
+        <tal:repeat tal:repeat="brain python:context.getFolderContents(contentFilter={'portal_type':'Portfolio', 
+                                                                                     'review_state':'published',                                                                                                                   
+                                                                                     'sort_on':'getObjPositionInParent'})">
+            <div class="item" tal:define="obj brain/getObject;
+                                          url brain/getURL;  
+                                          title brain/Title;
+                                          descr brain/Description;
+                                          has_image python:obj.getField('image');
+            ">
+
+                <div class="portfolioImageContainer">
+                    <a tal:attributes="href url">
+                        <img class="borderGrey" tal:condition="has_image" tal:attributes="src string:${url}/image_mini" />
+                    </a>
+                </div>
+                <h2 tal:content="title" />
+                <p tal:content="descr" />
+                <br />
+                [<a tal:attributes="href url" style="text-decoration:none">
+                    <span tal:content="more_info_str">more info</span>
+                </a>]
+                <br />
+            <div class="visualClear"> </div>
+            </div>
+        </tal:repeat>
+    </div>	
+</div>
+
+</body>
+</html>
+

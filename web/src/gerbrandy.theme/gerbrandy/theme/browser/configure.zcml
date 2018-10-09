@@ -1,0 +1,108 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:browser="http://namespaces.zope.org/browser"
+    i18n_domain="gerbrandy.theme">
+
+  <!-- 'gerbrandy.theme' Zope 3 browser layer
+    Register views, viewlets and resources for this layer to make sure
+    they only apply to the 'gerbrandy.theme' theme.
+    You can also use this layer to override default Plone browser views
+    and viewlets only within the 'gerbrandy.theme' theme.
+  -->
+  <interface
+      interface=".interfaces.IThemeSpecific"
+      type="zope.publisher.interfaces.browser.IBrowserSkinType"
+      name="gerbrandy.theme"
+      />
+  
+  <!-- Viewlets registration -->
+  <!-- EXAMPLE (UNCOMMENT TO MAKE AVAILABLE):
+  <browser:viewlet
+      name="gerbrandy.someviewlet"
+      manager="plone.app.layout.viewlets.interfaces.IPortalFooter"
+      class=".viewlets.MyViewlet"
+      layer=".interfaces.IThemeSpecific"
+      permission="zope2.View"
+      />
+  -->
+
+  <!-- Zope 3 browser resources -->
+
+  <!-- Resource directory for images
+    See gerbrandy/theme/browser/images/README.txt
+    for more information about registering images as Zope 3 browser
+    resources.
+  -->
+  <browser:resourceDirectory
+      name="gerbrandy.theme.images"
+      directory="images"
+      layer=".interfaces.IThemeSpecific"
+      />
+
+  <!-- Resource directory for stylesheets
+    See gerbrandy/theme/browser/stylesheets/README.txt
+    for more information about registering stylesheets as Zope 3 browser
+    resources.
+  -->
+  <browser:resourceDirectory
+      name="gerbrandy.theme.stylesheets"
+      directory="stylesheets"
+      layer=".interfaces.IThemeSpecific"
+      />
+
+
+
+<!--
+  <browser:page
+      for="*"
+      name="redirect_to_language_root"
+      class=".common.RedirectToLanguageRoot"
+      permission="zope2.View"
+      />
+
+  <browser:defaultView
+     name="redirect_to_language_root"
+     for="Products.CMFPlone.interfaces.siteroot.IPloneSiteRoot"
+     />
+-->
+
+  <!-- Browser views -->
+
+    <browser:page
+        for="*"
+        name="home-view"
+        template="home_view.pt"
+        permission="zope2.View"
+    />
+
+
+  <!-- Viwelets -->
+
+    <browser:viewlet
+        name="plone.footer"
+        for="*"
+        manager="plone.app.layout.viewlets.interfaces.IPortalFooter"
+        template="footer.pt"
+        permission="zope.Public"
+        layer=".interfaces.IThemeSpecific"
+        />
+
+  <!-- The site actions -->
+  <browser:viewlet
+      name="plone.personal_bar"
+      manager="plone.app.layout.viewlets.interfaces.IPortalFooter"
+      class="plone.app.layout.viewlets.common.PersonalBarViewlet"
+      permission="zope2.View"
+      />
+
+    <!-- Language selector -->
+    <browser:viewlet
+      name="plone.app.i18n.locales.languageselector"
+      manager="plone.app.layout.viewlets.interfaces.IPortalTop"
+      class=".common.TranslatableLanguageSelector"
+      permission="zope2.View"
+      layer=".interfaces.IThemeSpecific"
+      />
+
+
+</configure>

@@ -1,0 +1,5 @@
+<?xml version="1.0" ?>
+<layers>
+    <layer name="Gerbrandy theme"
+           interface="gerbrandy.theme.interfaces.IProductSpecific" />
+</layers>

@@ -1,0 +1,138 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2015-04-18 07:25+0000\n"
+"PO-Revision-Date: 2015-04-22 13:16+0100\n"
+"Last-Translator: jelle <jelle>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 1.5.4\n"
+
+#: templates/index.html:62
+msgid "Services"
+msgstr "Servizi"
+
+#: templates/index.html:65 templates/index.html.py:185
+msgid "Portfolio"
+msgstr "Portfolio"
+
+#: templates/index.html:68 templates/index.html.py:298
+msgid "Team"
+msgstr "Team"
+
+#: templates/index.html:72
+msgid "About"
+msgstr "Su di noi"
+
+#: templates/index.html:76
+msgid "Contact"
+msgstr "Contattaci"
+
+#: templates/index.html:113
+msgid "we make software"
+msgstr "facciamo software"
+
+#: templates/index.html:115
+msgid "Tell Me More"
+msgstr "Raccontami Tutto!"
+
+#: templates/index.html:126
+msgid "What we do"
+msgstr "Cosa facciamo"
+
+#: templates/index.html:128
+msgid ""
+"Gerbrandy Software is an internationally oriented software company based in "
+"Turin (Italy)"
+msgstr "Gerbrandy Software è un'azienda che sviluppa software. Siamo a Torino"
+
+#: templates/index.html:131
+msgid "We develop data-driven web applications"
+msgstr "Sviluppiamo applicazioni web"
+
+#: templates/index.html:186
+msgid "Projects Past and Present"
+msgstr "Progetti passati e presenti"
+
+#: templates/index.html:299
+msgid "People we work with"
+msgstr "Le persone con cui lavoriamo"
+
+#: templates/index.html:322
+msgid "Contact Us"
+msgstr "Contattaci"
+
+#: templates/index.html:330
+msgid "Visit us at"
+msgstr "Visitateci a"
+
+#: templates/index.html:340
+msgid "Telephone"
+msgstr "Telefono"
+
+#: templates/index.html:341
+msgid "Email"
+msgstr "Email"
+
+#: templates/index.html:342
+msgid "VAT number"
+msgstr "Partita IVA"
+
+#: templates/index.html:343
+msgid "Bank account"
+msgstr "Conto Corrente"
+
+#~ msgid "Partners and collaborators"
+#~ msgstr "Partner e collaboratori"
+
+#~ msgid "People and Companies we regularly work with"
+#~ msgstr "Persone e aziende con cui collaboriamo regolarmente"
+
+#~ msgid "About us"
+#~ msgstr "Su di noi"
+
+#~ msgid ""
+#~ "\n"
+#~ "                   We publish your data on the internet.\n"
+#~ "                   "
+#~ msgstr ""
+#~ "\n"
+#~ " Pubblicchiamo i vostri data sul web"
+
+#~ msgid "What?"
+#~ msgstr "Cosa?"
+
+#~ msgid "what we do"
+#~ msgstr "cosa facciamo"
+
+#~ msgid ""
+#~ "Gerbrandy Software is an internationally oriented software company based "
+#~ "in Turin (Italy). \n"
+#~ "                                    We develop web applications."
+#~ msgstr ""
+#~ "Gerbrandy Software è un'azienda che sviluppa software. I nostri ufffici "
+#~ "sono a Torino. Facciamo applicazione web"
+
+#~ msgid "Who?"
+#~ msgstr "Chi?"
+
+#~ msgid "who we are"
+#~ msgstr "chi siamo"
+
+#~ msgid "Where?"
+#~ msgstr "Dove?"
+
+#~ msgid "what can we do for you?"
+#~ msgstr "Cosa possiamo fare per te?"
+
+#~ msgid "you want it<br>we make it"
+#~ msgstr "tu lo pensi<br>noi lo creiamo"
