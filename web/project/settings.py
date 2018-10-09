@@ -87,8 +87,8 @@ LANGUAGE_CODE = 'en'
 # We cannot change the order of the languages without messsing up saving in backed
 #
 LANGUAGES = (
-    ('en', 'English'),
-    ('it', 'Italiano'),
+    ('en', 'EN'),
+    ('it', 'IT'),
 #     ('nl', 'Nederlands'),
 )
 

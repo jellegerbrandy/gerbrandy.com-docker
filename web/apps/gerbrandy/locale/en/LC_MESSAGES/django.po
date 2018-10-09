@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2015-04-18 07:25+0000\n"
+"POT-Creation-Date: 2018-10-09 18:43+0000\n"
 "PO-Revision-Date: 2013-05-17 12:37+0100\n"
 "Last-Translator: jelle <jelle>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,78 +16,40 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: templates/index.html:62
-msgid "Services"
-msgstr ""
-
-#: templates/index.html:65 templates/index.html.py:185
-msgid "Portfolio"
-msgstr ""
-
-#: templates/index.html:68 templates/index.html.py:298
-msgid "Team"
-msgstr ""
-
-#: templates/index.html:72
-msgid "About"
-msgstr ""
-
-#: templates/index.html:76
+#: templates/index.html:61
 msgid "Contact"
 msgstr ""
 
-#: templates/index.html:113
+#: templates/index.html:100
 msgid "we make software"
 msgstr ""
 
-#: templates/index.html:115
+#: templates/index.html:102
 msgid "Tell Me More"
 msgstr ""
 
-#: templates/index.html:126
-msgid "What we do"
+#: templates/index.html:113
+msgid "write or call"
 msgstr ""
 
-#: templates/index.html:128
-msgid ""
-"Gerbrandy Software is an internationally oriented software company based in "
-"Turin (Italy)"
-msgstr ""
-
-#: templates/index.html:131
-msgid "We develop data-driven web applications"
-msgstr ""
-
-#: templates/index.html:186
-msgid "Projects Past and Present"
-msgstr ""
-
-#: templates/index.html:299
-msgid "People we work with"
-msgstr ""
-
-#: templates/index.html:322
-msgid "Contact Us"
-msgstr ""
-
-#: templates/index.html:330
+#: templates/index.html:121
 msgid "Visit us at"
 msgstr ""
 
-#: templates/index.html:340
+#: templates/index.html:131
 msgid "Telephone"
 msgstr ""
 
-#: templates/index.html:341
+#: templates/index.html:132
 msgid "Email"
 msgstr ""
 
-#: templates/index.html:342
-msgid "VAT number"
+#: templates/index.html:133
+msgid "VAT"
 msgstr ""
 
-#: templates/index.html:343
-msgid "Bank account"
+#: templates/index.html:134
+msgid "IBAN"
 msgstr ""
 
 #~ msgid "Indonesian [short]"

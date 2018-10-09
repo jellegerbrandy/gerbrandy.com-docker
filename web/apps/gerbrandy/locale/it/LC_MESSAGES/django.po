@@ -7,89 +7,91 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2015-04-18 07:25+0000\n"
+"POT-Creation-Date: 2018-10-09 18:43+0000\n"
 "PO-Revision-Date: 2015-04-22 13:16+0100\n"
 "Last-Translator: jelle <jelle>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 1.5.4\n"
 
-#: templates/index.html:62
-msgid "Services"
-msgstr "Servizi"
-
-#: templates/index.html:65 templates/index.html.py:185
-msgid "Portfolio"
-msgstr "Portfolio"
-
-#: templates/index.html:68 templates/index.html.py:298
-msgid "Team"
-msgstr "Team"
-
-#: templates/index.html:72
-msgid "About"
-msgstr "Su di noi"
-
-#: templates/index.html:76
+#: templates/index.html:61
 msgid "Contact"
 msgstr "Contattaci"
 
-#: templates/index.html:113
+#: templates/index.html:100
 msgid "we make software"
 msgstr "facciamo software"
 
-#: templates/index.html:115
+#: templates/index.html:102
 msgid "Tell Me More"
 msgstr "Raccontami Tutto!"
 
-#: templates/index.html:126
-msgid "What we do"
-msgstr "Cosa facciamo"
+#: templates/index.html:113
+msgid "write or call"
+msgstr "Scrivici, o chiama"
 
-#: templates/index.html:128
-msgid ""
-"Gerbrandy Software is an internationally oriented software company based in "
-"Turin (Italy)"
-msgstr "Gerbrandy Software è un'azienda che sviluppa software. Siamo a Torino"
-
-#: templates/index.html:131
-msgid "We develop data-driven web applications"
-msgstr "Sviluppiamo applicazioni web"
-
-#: templates/index.html:186
-msgid "Projects Past and Present"
-msgstr "Progetti passati e presenti"
-
-#: templates/index.html:299
-msgid "People we work with"
-msgstr "Le persone con cui lavoriamo"
-
-#: templates/index.html:322
-msgid "Contact Us"
-msgstr "Contattaci"
-
-#: templates/index.html:330
+#: templates/index.html:121
 msgid "Visit us at"
 msgstr "Visitateci a"
 
-#: templates/index.html:340
+#: templates/index.html:131
 msgid "Telephone"
 msgstr "Telefono"
 
-#: templates/index.html:341
+#: templates/index.html:132
 msgid "Email"
 msgstr "Email"
 
-#: templates/index.html:342
-msgid "VAT number"
-msgstr "Partita IVA"
+#: templates/index.html:133
+msgid "VAT"
+msgstr ""
 
-#: templates/index.html:343
-msgid "Bank account"
-msgstr "Conto Corrente"
+#: templates/index.html:134
+msgid "IBAN"
+msgstr ""
+
+#~ msgid "Services"
+#~ msgstr "Servizi"
+
+#~ msgid "Portfolio"
+#~ msgstr "Portfolio"
+
+#~ msgid "Team"
+#~ msgstr "Team"
+
+#~ msgid "About"
+#~ msgstr "Su di noi"
+
+#~ msgid "What we do"
+#~ msgstr "Cosa facciamo"
+
+#~ msgid ""
+#~ "Gerbrandy Software is an internationally oriented software company based "
+#~ "in Turin (Italy)"
+#~ msgstr ""
+#~ "Gerbrandy Software è un'azienda che sviluppa software. Siamo a Torino"
+
+#~ msgid "We develop data-driven web applications"
+#~ msgstr "Sviluppiamo applicazioni web"
+
+#~ msgid "Projects Past and Present"
+#~ msgstr "Progetti passati e presenti"
+
+#~ msgid "People we work with"
+#~ msgstr "Le persone con cui lavoriamo"
+
+#~ msgid "Contact Us"
+#~ msgstr "Contattaci"
+
+#~ msgid "VAT number"
+#~ msgstr "Partita IVA"
+
+#~ msgid "Bank account"
+#~ msgstr "Conto Corrente"
 
 #~ msgid "Partners and collaborators"
 #~ msgstr "Partner e collaboratori"

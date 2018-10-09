@@ -2,6 +2,7 @@ FROM python:2
 ENV PYTHONUNBUFFERED 1
 RUN apt-get update
 RUN apt-get install cron -y
+RUN apt-get install gettext -y
 
 RUN mkdir /site
 WORKDIR /site
