@@ -16,8 +16,8 @@ DATABASES = {
 
 }
 
-# DEBUG = True
-DEBUG = False
+DEBUG = True
+# DEBUG = False
 
 DEFAULT_FROM_EMAIL = 'info@gerbrandy.com'
 
