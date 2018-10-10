@@ -16,14 +16,15 @@ DATABASES = {
 
 }
 
-DEBUG = True
+# DEBUG = True
+DEBUG = False
 
 DEFAULT_FROM_EMAIL = 'info@gerbrandy.com'
 
 GOOGLE_ANALYTICS_ID = ''
 
-INSTALLED_APPS += ('debug_toolbar',)
-MIDDLEWARE_CLASSES = ['debug_toolbar.middleware.DebugToolbarMiddleware'] + MIDDLEWARE_CLASSES
+# INSTALLED_APPS += ('debug_toolbar',)
+# MIDDLEWARE_CLASSES = ['debug_toolbar.middleware.DebugToolbarMiddleware'] + MIDDLEWARE_CLASSES
 INTERNAL_IPS = ('127.0.0.1',)
 
 TEST_ENVIRONMENT = False
